@@ -1,2 +1,2 @@
 # dados-atletas
-Projeto 2: dados-atletas
+Os organizadores da competição realizada durante o projeto anterior (notas-atletas) gostaram muito da solução proposta e do perfil de desenvolvimento. Com isso, eles resolveram fazer uma nova encomenda utilizando a linguagem JavaScript, onde através deste projeto foi criado um software capaz de receber informações dos atletas e exibir a categoria, IMC, média calculada e demais informações capturadas.
